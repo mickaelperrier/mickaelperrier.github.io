@@ -1,5 +1,6 @@
 body {
-  background-color: rgb(25, 25, 27)
+  background-color: rgb(25, 25, 27);
+  height: 100vh;
 }
 
 h1 {
@@ -7,13 +8,8 @@ h1 {
   font-size: 25pt;
 }
 
-#map {
-  width: 750px;
-  height: 750px;
-}
-
-.my_popup {
-  background-color: darkslategrey;
-  color:lavenderblush;
-  border: 2px solid #FF24AA;
+#container {
+  height: calc(100% - 100px);
+  display: grid;
+  grid-template-columns: repeat(2, 2fr);
 }
